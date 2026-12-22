@@ -60,18 +60,4 @@ Batasan:
 - Jangan menambah dependency baru.
 - Jangan menulis data laporan langsung di `script.js`.
 - Pertahankan tampilan dashboard yang sudah ada.
-
-Pengumpulan:
-
-1. Clone repository ini, lalu kerjakan di komputer sendiri.
-2. Buat satu commit untuk setiap masalah yang diperbaiki, dengan pesan yang jelas.
-3. Saat 15 menit habis, commit dulu hasil yang ada, walaupun belum selesai.
-4. Buat repository baru di akun GitHub sendiri dengan visibility **Private**, tanpa README. Jangan memakai fork.
-5. Push hasilnya ke repository tersebut:
-
-   ```bash
-   git remote set-url origin https://github.com/USERNAME/NAMA-REPO.git
-   git push -u origin main
-   ```
-
-6. Undang `NovalYsf01` sebagai collaborator lewat Settings > Collaborators, lalu kirim link repository-nya ke pewawancara.
+- Clone repository ini, kerjakan di komputer sendiri, lalu push hasilnya ke GitHub kamu dan kirim link-nya.
