@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Laporan Audit Operasional</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="dashboard" aria-labelledby="page-title">
+        <header class="masthead">
+          <div class="masthead-content">
+            <div class="brand-row">
+              <div class="brand-lockup" aria-label="Alfamart dan building">
+                <img src="public/Alfamart-Emblem-small.png" alt="Logo Alfamart" class="alfamart-logo" />
+                <span class="brand-divider" aria-hidden="true"></span>
+                <img src="public/Building-Logo.png" alt="Logo building" class="building-logo" />
+              </div>
+              <span class="interview-badge">Test Interview</span>
+            </div>
+
+            <div class="masthead-grid">
+              <div class="title-block">
+                <p class="eyebrow">Rekap laporan cabang</p>
+                <h1 id="page-title">Laporan Audit Operasional</h1>
+                <p class="lead">Ringkasan temuan dan tindak lanjut area hari ini.</p>
+              </div>
+
+              <div class="masthead-metrics" aria-label="Ringkasan pemantauan">
+                <article class="mini-card">
+                  <span>Tanggal pantau</span>
+                  <strong>10 Sep 2026</strong>
+                </article>
+                <article class="mini-card">
+                  <span>Total laporan</span>
+                  <strong data-total-report>-</strong>
+                </article>
+              </div>
+            </div>
+          </div>
+          <div class="brand-strip" aria-hidden="true">
+            <span class="strip-red"></span>
+            <span class="strip-yellow"></span>
+            <span class="strip-blue"></span>
+          </div>
+        </header>
+
+        <p class="alert" data-error hidden></p>
+
+        <section class="summary-grid" aria-label="Ringkasan laporan">
+          <article class="summary-card">
+            <span>Audit hari ini</span>
+            <strong data-summary="total">-</strong>
+            <p data-summary-detail="total">Memuat laporan</p>
+          </article>
+          <article class="summary-card">
+            <span>Prioritas tinggi</span>
+            <strong data-summary="high">-</strong>
+            <p>Perlu tindak lanjut maksimal H+2</p>
+          </article>
+          <article class="summary-card">
+            <span>Menunggu bukti</span>
+            <strong data-summary="waiting">-</strong>
+            <p>Laporan di tahap verifikasi</p>
+          </article>
+          <article class="summary-card">
+            <span>Selesai</span>
+            <strong data-summary="done">-</strong>
+            <p>Sudah ditutup oleh pemilik area</p>
+          </article>
+        </section>
+
+        <section class="table-card" aria-labelledby="table-title">
+          <div class="table-toolbar">
+            <div>
+              <h2 id="table-title">Daftar laporan</h2>
+              <p>Cari nomor audit, area, temuan, status, atau PIC.</p>
+            </div>
+            <label class="search-field">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="sr-only">Cari laporan audit</span>
+              <input data-search type="search" placeholder="Cari laporan..." />
+            </label>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Audit</th>
+                  <th>Area</th>
+                  <th>Temuan</th>
+                  <th>Prioritas</th>
+                  <th>Status</th>
+                  <th>Pemilik</th>
+                  <th>Target</th>
+                  <th>Dampak</th>
+                </tr>
+              </thead>
+              <tbody data-report-table>
+                <tr>
+                  <td colspan="8" class="muted-row">Memuat laporan...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
